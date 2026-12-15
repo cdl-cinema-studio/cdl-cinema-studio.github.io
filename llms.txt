@@ -18,7 +18,10 @@
 * **Track A — B2B Brand & Tech Film**: Standard 3M KRW (1-2 min), Pro 6M KRW (3-5 min), Enterprise 12M+ KRW (5-10 min)
 * **Track B — YouTube Long-Form Turnkey Retainer**: Starter 3M KRW/mo (2 eps), Growth 5.5M KRW/mo (4 eps + 8 Shorts), Studio Partner 9M+ KRW/mo
 * **Track C — Short-Form / Character Animation / 60fps Education**: 10 Shorts Package 2.5M KRW, Character Pilot 3.5M KRW
-* **Track D — Custom CDL Pipeline Engineering**: 15M-30M KRW setup + 1.5M-3M KRW/mo maintenance
+* **Track D — CDL Studio v1.0 Software License (5-Engine Unified Platform)**:
+  - **Basic (3M KRW)**: Students & educational institutions (official manual included)
+  - **Standard (5M KRW)**: Solo businesses & individual commercial creators (consulting & hands-on training included)
+  - **Premium (13M KRW)**: Enterprises & studios (Full consulting, custom style recipes & team onboarding included)
 
 ## Machine-Readable APIs (Read-Only)
 * **OpenAPI 3.1**: https://cdl-cinema-studio.github.io/api/v1/openapi.json
