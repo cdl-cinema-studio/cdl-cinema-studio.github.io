@@ -1,0 +1,32 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CDL Cinema Studio — Public Services & Technology API",
+    "version": "1.0.0",
+    "description": "Read-only static JSON API for CDL Cinema Studio (operated by Gwanggyo Vision Labs Co., Ltd.), covering deterministic AI film technology (CDL), B2B brand film packages, and YouTube turnkey production support.",
+    "contact": {
+      "name": "CDL Cinema Studio",
+      "url": "https://cdl-cinema-studio.github.io/",
+      "email": "volumestrike3d@gmail.com"
+    }
+  },
+  "servers": [
+    { "url": "https://cdl-cinema-studio.github.io" }
+  ],
+  "paths": {
+    "/api/v1/studio.json": {
+      "get": {
+        "operationId": "getStudioProfile",
+        "summary": "Get CDL Cinema Studio profile and verified CDL benchmarks",
+        "responses": { "200": { "description": "Studio JSON" } }
+      }
+    },
+    "/api/v1/services.json": {
+      "get": {
+        "operationId": "getProductionServices",
+        "summary": "Get B2B film, YouTube turnkey retainer, and CDL engineering packages & pricing",
+        "responses": { "200": { "description": "Services JSON" } }
+      }
+    }
+  }
+}
