@@ -32,9 +32,13 @@
     },
     {
       "id": "track-d",
-      "name": "Custom CDL Pipeline Engineering",
-      "setup_krw_range": [15000000, 30000000],
-      "maintenance_monthly_krw_range": [1500000, 3000000]
+      "name": "CDL Studio v1.0 Software License",
+      "product_version": "1.0",
+      "tiers": [
+        { "tier": "Basic", "target": "Students & educational institutions", "support": "Official manual only", "price_krw": 3000000 },
+        { "tier": "Standard", "target": "Solo businesses & individual commercial use", "support": "Consulting & training included", "price_krw": 5000000 },
+        { "tier": "Premium", "target": "Enterprises & production studios", "support": "Full consulting included", "price_krw": 13000000 }
+      ]
     }
   ]
 }
