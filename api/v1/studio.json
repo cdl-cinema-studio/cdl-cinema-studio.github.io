@@ -13,8 +13,19 @@
     "contact_email": "volumestrike3d@gmail.com"
   },
   "core_technology": {
-    "name": "CDL (Cinema Description Language)",
+    "name": "PDL / CDL (Prompt & Cinema Description Language)",
     "architecture": "3-Layer Model-Independent Deterministic AI Cinema Compiler",
+    "engineering_heritage": {
+      "since_year": 2005,
+      "experience_years": "20+",
+      "domains": [
+        "Industrial 3D CT & X-ray Volumetric Visualization",
+        "Lossless 32-bit Floating-Point Imaging & Physics-Based Restoration",
+        "PDL / CDL Structured Prompt & Cinema Compilation",
+        "ONNX Runtime / DirectML On-Device AI Vision Inference",
+        "CUDA / DirectCompute GPU Parallel Computing"
+      ]
+    },
     "verified_benchmarks": {
       "unbroken_onetake_seconds": 50,
       "longform_uninterrupted_minutes": 17,
