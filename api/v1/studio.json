@@ -10,7 +10,8 @@
     "business_registration_number": "477-87-03834",
     "corporate_registration_number": "134511-0079667",
     "country": "KR",
-    "contact_email": "volumestrike3d@gmail.com"
+    "contact_email": "volumestrike3d@gmail.com",
+    "kakaotalk_openchat": "https://open.kakao.com/o/sfQkLw1i"
   },
   "core_technology": {
     "name": "PDL / CDL (Prompt & Cinema Description Language)",
