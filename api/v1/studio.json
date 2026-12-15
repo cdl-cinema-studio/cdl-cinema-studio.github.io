@@ -1,7 +1,9 @@
 {
   "schema_version": "1.0.0",
   "updated_at": "2026-12-15",
-  "studio_name": "CDL Cinema Studio",
+  "studio_name": "DEEP CINEMA STUDIO",
+  "studio_name_ko": "딥 시네마 스튜디오",
+  "tagline": "Powered by CDL Engine",
   "operator": {
     "legal_name_ko": "주식회사 광교비전랩스",
     "legal_name_en": "Gwanggyo Vision Labs Co., Ltd.",
