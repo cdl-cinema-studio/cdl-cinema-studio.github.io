@@ -1,6 +1,6 @@
-# CDL Cinema Studio — Deterministic AI Film & YouTube Production
+# DEEP CINEMA STUDIO — Powered by CDL Engine (Deterministic AI Film & YouTube Production)
 
-> CDL Cinema Studio is an AI cinema and YouTube production support division operated by **Gwanggyo Vision Labs Co., Ltd. (주식회사 광교비전랩스)**, Republic of Korea. Powered by **CDL (Cinema Description Language)**, the studio replaces random AI prompt gambling with a deterministic 3-layer production compiler for B2B brand films and long-form YouTube channels.
+> **DEEP CINEMA STUDIO (딥 시네마 스튜디오)** is an AI cinema and YouTube production support studio operated by **Gwanggyo Vision Labs Co., Ltd. (주식회사 광교비전랩스)**, Republic of Korea. Powered by our proprietary **CDL Engine (Cinema Description Language)**, the studio replaces random AI prompt gambling with a deterministic 3-layer production compiler for B2B brand films and long-form YouTube channels.
 
 ## Core Engineering Advantages (CDL)
 * **3-Layer Model-Independent Architecture**: Separates reusable `.cdl` scripts from swappable generative video backend drivers.
