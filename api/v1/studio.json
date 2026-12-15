@@ -15,7 +15,14 @@
   },
   "core_technology": {
     "name": "PDL / CDL (Prompt & Cinema Description Language)",
-    "architecture": "3-Layer Model-Independent Deterministic AI Cinema Compiler",
+    "architecture": "5-Engine Modular Deterministic Cinema Pipeline (TIV -> SNA -> SVCE -> OTL -> CDL)",
+    "five_cinema_engines": [
+      { "id": "TIV", "name": "Tier Intelligence Vault", "role": "Topic, title & hook validation (What to make)" },
+      { "id": "SNA", "name": "Script Narrative Architecture", "role": "Retention-driven narrative & rhythm engineering (How to write)" },
+      { "id": "SVCE", "name": "Script-to-Visual Coupling Engine", "role": "Causal script-to-visual coupling & negation guard (What to show & when)" },
+      { "id": "OTL", "name": "One-Take Continuity Logic", "role": "Switchable One-Take / Standard Cut / Hybrid continuity (How shots connect)" },
+      { "id": "CDL", "name": "Cinema Description Language", "role": "Model-independent deterministic compiler, linter & QA (How to produce)" }
+    ],
     "engineering_heritage": {
       "since_year": 2005,
       "experience_years": "20+",
