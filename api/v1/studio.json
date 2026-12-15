@@ -14,7 +14,7 @@
     "kakaotalk_openchat": "https://open.kakao.com/o/sfQkLw1i"
   },
   "core_technology": {
-    "name": "PDL / CDL (Prompt & Cinema Description Language)",
+    "name": "CDL Studio v1.0",
     "architecture": "5-Engine Modular Deterministic Cinema Platform",
     "five_cinema_engines": [
       { "id": "TIV", "name": "Tier Intelligence Vault", "role": "Proprietary market & planning validation" },
@@ -29,7 +29,7 @@
       "domains": [
         "Industrial 3D CT & X-ray Volumetric Visualization",
         "Lossless 32-bit Floating-Point Imaging & Physics-Based Restoration",
-        "PDL / CDL Structured Prompt & Cinema Compilation",
+        "CDL Studio v1.0 Deterministic Cinema Platform",
         "ONNX Runtime / DirectML On-Device AI Vision Inference",
         "CUDA / DirectCompute GPU Parallel Computing"
       ]
@@ -39,7 +39,7 @@
       "longform_uninterrupted_minutes": 17,
       "longform_shots": 208,
       "resolution": "2K (1920x1088)",
-      "quality_gate": "2K Anchor Still Pre-Approval + Golden Reference Regression QA"
+      "quality_gate": "2K Anchor Still Pre-Approval + Automated Quality Assurance"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "DEEP CINEMA STUDIO (Powered by CDL Engine) — Public Services & Technology API",
+    "title": "DEEP CINEMA STUDIO (Powered by CDL Studio v1.0) — Public Services & License API",
     "version": "1.0.0",
-    "description": "Read-only static JSON API for DEEP CINEMA STUDIO (operated by Gwanggyo Vision Labs Co., Ltd.), covering deterministic AI film technology (CDL Engine), B2B brand film packages, and YouTube turnkey production support.",
+    "description": "Read-only static JSON API for DEEP CINEMA STUDIO (operated by Gwanggyo Vision Labs Co., Ltd.), covering the CDL Studio v1.0 5-engine platform, B2B brand film packages, YouTube turnkey production, and software license tiers.",
     "contact": {
       "name": "DEEP CINEMA STUDIO",
       "url": "https://cdl-cinema-studio.github.io/",
