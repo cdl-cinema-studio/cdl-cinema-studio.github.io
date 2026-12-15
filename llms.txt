@@ -7,11 +7,12 @@
 * **PDL / CDL Deterministic Prompt & Cinema Engineering**: Replaces ad-hoc prompting with structured PDL (Prompt Description Language) and CDL (Cinema Description Language) compilers and compile-time linters.
 * **ONNX / DirectML AI Vision & GPU Parallel Computing**: Combines ONNX Runtime / DirectML edge AI inference, CUDA / DirectCompute GPU parallel processing, and physics-based artifact restoration for deterministic 2K long-form cinema production.
 
-## Core Engineering Advantages (CDL)
-* **3-Layer Model-Independent Architecture**: Separates reusable `.cdl` scripts from swappable generative video backend drivers.
-* **Pre-Flight Linter & Camera Physics**: Compile-time banned-term linting and empirically calibrated physical motion strength across 10 camera verbs.
-* **Proven Long-Form Reliability**: Verified 50-second unbroken zero-jump one-take sequences and 17-minute+ (208-shot) uninterrupted 2K production pipelines.
-* **Golden Reference Regression QA**: Automated side-by-side comparison against benchmark reference masters prior to delivery.
+## The 5 Independent Cinema Engines of CDL Studio (TIV → SNA → SVCE → OTL → CDL)
+* **01. TIV (Tier Intelligence Vault — Planning & Hook Validation)**: Eliminates guesswork by validating topic, title, and opening hooks against 5-tier performance intelligence before production starts.
+* **02. SNA (Script Narrative Architecture — Retention Script Engineering)**: Structures scripts with proven short-sentence rhythm, open loops, and payoff curves to sustain high viewer retention across 10–20 minute films.
+* **03. SVCE (Script-to-Visual Coupling Engine — Causal Visual Sync)**: Prevents slideshow pacing and negation-pollution errors by coupling each script beat to exact visual causality, color temperature, and audio J-cuts.
+* **04. OTL (One-Take Continuity Logic — Flexible Shot Connection)**: Independently switches between unbroken One-Take, Standard Cut, and Hybrid continuity modes with smooth portal transitions and camera easing.
+* **05. CDL (Cinema Description Language — Deterministic Production Compiler)**: Compiles the 4 upstream engines into model-independent deterministic code with compile-time linting, camera physics, and regression QA for zero-defect 2K long-form production.
 
 ## Services & Standard Pricing (KRW, VAT Excluded)
 * **Track A — B2B Brand & Tech Film**: Standard 3M KRW (1-2 min), Pro 6M KRW (3-5 min), Enterprise 12M+ KRW (5-10 min)

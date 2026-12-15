@@ -229,6 +229,77 @@
     .cdl-box p { font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
     .cdl-arrow { text-align: center; color: var(--gold); font-size: 22px; font-weight: 800; }
 
+    /* 5-Engine Suite Cards */
+    .engine-flow-strip {
+      display: grid;
+      grid-template-columns: 1fr 22px 1fr 22px 1fr 22px 1fr 22px 1fr;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 16px;
+      margin-bottom: 24px;
+    }
+    .ef-node {
+      background: #0f0d15;
+      border: 1px solid #302940;
+      border-radius: 8px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .ef-code { font-size: 16px; font-weight: 900; color: var(--gold); letter-spacing: 0.4px; }
+    .ef-role { font-size: 11.5px; color: #fff; font-weight: 700; margin-top: 2px; }
+    .ef-sub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+    .ef-arr { text-align: center; color: var(--gold); font-weight: 900; font-size: 18px; }
+    .engine-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .engine-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 22px 24px;
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .engine-head .eng-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      color: #0b0a0e;
+      background: var(--gold);
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .engine-head h3 { font-size: 19px; color: #fff; margin-bottom: 4px; }
+    .engine-head .eng-en { font-size: 12px; color: var(--text-muted); }
+    .engine-body {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .eng-col {
+      background: #0f0d15;
+      border: 1px solid #262133;
+      border-radius: 8px;
+      padding: 13px 14px;
+    }
+    .eng-col-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 5px;
+      letter-spacing: 0.3px;
+    }
+    .eng-col p { font-size: 13px; color: #dcd7e4; line-height: 1.55; }
+
     /* Packages Grid */
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .pkg {
@@ -361,8 +432,8 @@
 
     @media (max-width: 860px) {
       .hero h1 { font-size: 30px; }
-      .metrics, .grid-2, .gates, .cdl-flow, .portfolio-grid, .faq-list { grid-template-columns: 1fr; }
-      .cdl-arrow { transform: rotate(90deg); }
+      .metrics, .grid-2, .gates, .cdl-flow, .portfolio-grid, .faq-list, .engine-flow-strip, .engine-card, .engine-body { grid-template-columns: 1fr; }
+      .cdl-arrow, .ef-arr { transform: rotate(90deg); }
       .nav-links { display: none; }
     }
   </style>
@@ -382,7 +453,7 @@
       </div>
       <div class="nav-links">
         <a href="#portfolio">2K 실증작</a>
-        <a href="#cdl-tech">CDL 기술</a>
+        <a href="#cdl-tech">5대 시네마 엔진</a>
         <a href="#heritage">20년 영상 공학</a>
         <a href="#packages">제작 패키지</a>
         <a href="#faq">FAQ</a>
@@ -471,27 +542,153 @@
   <section id="cdl-tech">
     <div class="container">
       <div class="sec-head">
-        <h2>왜 일반 AI 대행사가 아닌 CDL인가?</h2>
-        <p>프롬프트 감에 의존하는 확률 뽑기를 3계층 소프트웨어 공학 파이프라인으로 대체했습니다</p>
+        <span class="pill" style="margin-bottom: 14px;">5 INDEPENDENT PROPRIETARY ENGINES</span>
+        <h2>CDL Studio의 5대 시네마 엔진</h2>
+        <p>단순 프롬프트 뽑기가 아닌, 기획 → 대본 → 장면 매칭 → 컷 연결 → 2K 양산까지 5개의 독립 공학 엔진이 유기적으로 작동합니다</p>
       </div>
-      <div class="cdl-arch">
-        <div class="cdl-flow">
-          <div class="cdl-box">
-            <div class="cdl-step">LAYER 01 · FRONTEND SCRIPT</div>
-            <h3>CDL 연출 추상화 언어</h3>
-            <p>장면·화풍·조명·의상·카메라 동사를 프로그래밍 언어처럼 구조화합니다. AI 모델이 바뀌어도 고객의 작품 스크립트는 영구 자산으로 보존됩니다.</p>
+
+      <!-- 5-Engine Pipeline Strip -->
+      <div class="engine-flow-strip" aria-label="CDL Studio 5대 시네마 엔진 파이프라인: TIV, SNA, SVCE, OTL, CDL">
+        <div class="ef-node">
+          <div class="ef-code">01 · TIV</div>
+          <div class="ef-role">기획 · 흥행 검증</div>
+          <div class="ef-sub">무엇을 만들까?</div>
+        </div>
+        <div class="ef-arr">→</div>
+        <div class="ef-node">
+          <div class="ef-code">02 · SNA</div>
+          <div class="ef-role">서사 · 대본 설계</div>
+          <div class="ef-sub">어떻게 쓸까?</div>
+        </div>
+        <div class="ef-arr">→</div>
+        <div class="ef-node">
+          <div class="ef-code">03 · SVCE</div>
+          <div class="ef-role">대본↔영상 커플링</div>
+          <div class="ef-sub">언제 뭘 보여줄까?</div>
+        </div>
+        <div class="ef-arr">→</div>
+        <div class="ef-node">
+          <div class="ef-code">04 · OTL</div>
+          <div class="ef-role">원테이크 · 컷 제어</div>
+          <div class="ef-sub">어떻게 이을까?</div>
+        </div>
+        <div class="ef-arr">→</div>
+        <div class="ef-node">
+          <div class="ef-code">05 · CDL</div>
+          <div class="ef-role">결정론적 양산 컴파일</div>
+          <div class="ef-sub">오차 0% 제작</div>
+        </div>
+      </div>
+
+      <!-- 5 Detailed Customer-Language Engine Cards -->
+      <div class="engine-cards">
+        <div class="engine-card">
+          <div class="engine-head">
+            <span class="eng-badge">ENGINE 01 · TIV</span>
+            <h3>흥행 · 기획 검증 엔진</h3>
+            <div class="eng-en">Tier Intelligence Vault</div>
           </div>
-          <div class="cdl-arrow">→</div>
-          <div class="cdl-box">
-            <div class="cdl-step">LAYER 02 · COMPILER &amp; LINTER</div>
-            <h3>사전 오류 차단 &amp; 물리 계수 주입</h3>
-            <p>실행 전 금지어 린터(Pre-Flight Linter)로 환각·질감 오염을 차단하고, 10대 카메라 동사별 실증 물리 계수를 자동 주입해 정체·부양 오류를 방지합니다.</p>
+          <div class="engine-body">
+            <div class="eng-col">
+              <div class="eng-col-label">왜 필요한가요?</div>
+              <p>아무리 영상이 화려해도 주제·제목·오프닝 훅이 빗나가면 시청자가 클릭하지 않아 제작비만 낭비됩니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">어떤 일을 하나요?</div>
+              <p>성과 5티어 데이터와 실패 패턴(지뢰)을 사전 분석해, 반응이 검증된 주제·제목·오프닝 전략을 데이터로 선별합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">쓰면 어떻게 되나요?</div>
+              <p>감으로 찍어 실패하는 리스크를 없애고, 처음부터 <strong>클릭과 끝까지 시청이 보장되는 기획</strong>으로 출발합니다.</p>
+            </div>
           </div>
-          <div class="cdl-arrow">→</div>
-          <div class="cdl-box">
-            <div class="cdl-step">LAYER 03 · FACTORY &amp; QA</div>
-            <h3>2K 무중단 양산 &amp; 회귀 검증</h3>
-            <p>2K 앵커 스틸 사전 승인 후 장편을 무중단 렌더링하며, 기준 레퍼런스 상하 대조 회귀 검증을 거쳐 일관된 극장급 화질로 납품합니다.</p>
+        </div>
+
+        <div class="engine-card">
+          <div class="engine-head">
+            <span class="eng-badge">ENGINE 02 · SNA</span>
+            <h3>서사 · 대본 설계 엔진</h3>
+            <div class="eng-en">Script Narrative Architecture</div>
+          </div>
+          <div class="engine-body">
+            <div class="eng-col">
+              <div class="eng-col-label">왜 필요한가요?</div>
+              <p>정보만 나열하는 교과서식 대본은 지루해서 시청자가 30초 안에 영상을 이탈해 버립니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">어떤 일을 하나요?</div>
+              <p>단문 호흡→반전 리듬, 챕터별 궁금증 유발과 회수(오픈루프) 등 검증된 서사 리듬으로 대본 구조를 정밀 설계합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">쓰면 어떻게 되나요?</div>
+              <p>10~20분 장편 유튜브나 기업 스토리텔링 필름도 <strong>끝까지 몰입도가 떨어지지 않는 시청 유지율</strong>을 확보합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card">
+          <div class="engine-head">
+            <span class="eng-badge">ENGINE 03 · SVCE</span>
+            <h3>대본↔영상 정밀 커플링 엔진</h3>
+            <div class="eng-en">Script-to-Visual Coupling Engine</div>
+          </div>
+          <div class="engine-body">
+            <div class="eng-col">
+              <div class="eng-col-label">왜 필요한가요?</div>
+              <p>일반 AI 영상은 문장마다 엉뚱한 그림을 슬라이드처럼 붙이거나, 부정문 대사에 반대 그림을 그려버리는 오류가 잦습니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">어떤 일을 하나요?</div>
+              <p>대본의 인과관계·반전·부정어 오류를 분석해 정확한 타이밍에 맞는 장면·색온도·오디오 선행(J-Cut)을 자동 매칭합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">쓰면 어떻게 되나요?</div>
+              <p>파워포인트식 나열이 아닌, <strong>대사와 화면이 영화처럼 완벽하게 맞물려 메시지와 감정을 극대화</strong>합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card">
+          <div class="engine-head">
+            <span class="eng-badge">ENGINE 04 · OTL</span>
+            <h3>원테이크 · 컷 연속성 제어 엔진</h3>
+            <div class="eng-en">One-Take Continuity Logic</div>
+          </div>
+          <div class="engine-body">
+            <div class="eng-col">
+              <div class="eng-col-label">왜 필요한가요?</div>
+              <p>브랜드 필름은 압도적인 원테이크가, 숏폼·유튜브는 속도감 있는 컷 전환이 필요해 목적별 연출 방식이 다릅니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">어떤 일을 하나요?</div>
+              <p>원테이크·일반 컷·하이브리드 모드를 독립 옵션으로 선택하고, 공간 통과 전환과 카메라 속도(이징)를 정밀 제어합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">쓰면 어떻게 되나요?</div>
+              <p><strong>50초 무컷 원테이크</strong>부터 리듬감 있는 <strong>유튜브·숏폼 편집</strong>까지 브랜드 성격에 딱 맞는 연출을 자유롭게 구현합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="engine-card">
+          <div class="engine-head">
+            <span class="eng-badge">ENGINE 05 · CDL</span>
+            <h3>결정론적 시네마 컴파일 엔진</h3>
+            <div class="eng-en">Cinema Description Language</div>
+          </div>
+          <div class="engine-body">
+            <div class="eng-col">
+              <div class="eng-col-label">왜 필요한가요?</div>
+              <p>일반 AI 툴은 매번 결과가 달라지는 랜덤 뽑기 구조라 화풍 붕괴·인물 기형·무한 수정 지옥이 발생합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">어떤 일을 하나요?</div>
+              <p>4대 엔진의 설계를 코드로 컴파일하고, 사전 금지어 린터·카메라 물리 계수·회귀 QA로 오류를 실행 전 차단합니다.</p>
+            </div>
+            <div class="eng-col">
+              <div class="eng-col-label">쓰면 어떻게 되나요?</div>
+              <p><strong>17분 208샷 무중단 2K 양산</strong>과 수정 리스크 0%를 실현하며, 차세대 AI 모델 출시 시 기존 작품을 무손실 업그레이드합니다.</p>
+            </div>
           </div>
         </div>
       </div>
