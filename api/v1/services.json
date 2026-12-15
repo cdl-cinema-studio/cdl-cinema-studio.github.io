@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-15",
+  "currency": "KRW",
+  "vat_included": false,
+  "tracks": [
+    {
+      "id": "track-a",
+      "name": "B2B Brand & Tech Film",
+      "tiers": [
+        { "tier": "Standard", "duration": "1-2 min", "lead_time_days": "5-7", "price_krw": 3000000 },
+        { "tier": "Pro", "duration": "3-5 min", "lead_time_days": "7-10", "price_krw": 6000000 },
+        { "tier": "Enterprise", "duration": "5-10 min", "lead_time_days": "14+", "price_krw_from": 12000000 }
+      ]
+    },
+    {
+      "id": "track-b",
+      "name": "YouTube Long-Form Turnkey Retainer",
+      "tiers": [
+        { "tier": "Starter", "episodes_per_month": 2, "duration_per_ep": "8-12 min", "monthly_price_krw": 3000000 },
+        { "tier": "Growth", "episodes_per_month": 4, "duration_per_ep": "10-15 min", "shorts_per_month": 8, "monthly_price_krw": 5500000 },
+        { "tier": "Studio Partner", "episodes_per_month": "4-8", "duration_per_ep": "15-20 min", "monthly_price_krw_from": 9000000 }
+      ]
+    },
+    {
+      "id": "track-c",
+      "name": "Short-Form, Character Animation & 60fps Education",
+      "packages": [
+        { "name": "10 Shorts Package (30-60s)", "price_krw": 2500000 },
+        { "name": "Fixed-Character Series Pilot (3-5 min)", "price_krw": 3500000 }
+      ]
+    },
+    {
+      "id": "track-d",
+      "name": "Custom CDL Pipeline Engineering",
+      "setup_krw_range": [15000000, 30000000],
+      "maintenance_monthly_krw_range": [1500000, 3000000]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-15",
+  "studio_name": "CDL Cinema Studio",
+  "operator": {
+    "legal_name_ko": "주식회사 광교비전랩스",
+    "legal_name_en": "Gwanggyo Vision Labs Co., Ltd.",
+    "business_registration_number": "477-87-03834",
+    "corporate_registration_number": "134511-0079667",
+    "country": "KR",
+    "contact_email": "volumestrike3d@gmail.com"
+  },
+  "core_technology": {
+    "name": "CDL (Cinema Description Language)",
+    "architecture": "3-Layer Model-Independent Deterministic AI Cinema Compiler",
+    "verified_benchmarks": {
+      "unbroken_onetake_seconds": 50,
+      "longform_uninterrupted_minutes": 17,
+      "longform_shots": 208,
+      "resolution": "2K (1920x1088)",
+      "quality_gate": "2K Anchor Still Pre-Approval + Golden Reference Regression QA"
+    }
+  }
+}
