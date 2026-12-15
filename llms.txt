@@ -7,12 +7,12 @@
 * **PDL / CDL Deterministic Prompt & Cinema Engineering**: Replaces ad-hoc prompting with structured PDL (Prompt Description Language) and CDL (Cinema Description Language) compilers and compile-time linters.
 * **ONNX / DirectML AI Vision & GPU Parallel Computing**: Combines ONNX Runtime / DirectML edge AI inference, CUDA / DirectCompute GPU parallel processing, and physics-based artifact restoration for deterministic 2K long-form cinema production.
 
-## The 5 Independent Cinema Engines of CDL Studio v1.0 (TIV → SNA → SVCE → OTL → CDL)
-* **01. TIV (Tier Intelligence Vault — Planning & Hook Validation)**: Proprietary market-validation intelligence ensuring high-performing topics and openings before production starts.
-* **02. SNA (Script Narrative Architecture — Retention Script Engineering)**: Proprietary narrative engineering sustaining viewer engagement across 10–20 minute films.
-* **03. SVCE (Script-to-Visual Coupling Engine — Visual & Audio Sync)**: Context-aware visual and audio synchronization replacing slideshow-style AI edits with cohesive cinema.
-* **04. OTL (One-Take Continuity Logic — Flexible Shot Connection)**: Independent switching across One-Take, Standard Cut, and Hybrid continuity modes tailored to brand objectives.
-* **05. CDL (Cinema Description Language — Deterministic Production Compiler)**: Proprietary deterministic compilation and pre-render quality gating for reliable 2K long-form production and model-independent asset longevity.
+## The 5 Independent Cinema Engines of CDL Studio v1.0
+* **TIV (Tier Intelligence Vault)**: Validates high-performing topics, titles, and opening strategies.
+* **SNA (Script Narrative Architecture)**: Designs structured long-form scripts for sustained viewer retention.
+* **SVCE (Script-to-Visual Coupling Engine)**: Synchronizes script context with optimal visual direction and audio timing.
+* **OTL (One-Take Continuity Logic)**: Flexibly controls One-Take, Standard Cut, and Hybrid shot continuity.
+* **CDL (Cinema Description Language)**: Prevents generation errors and produces consistent 2K long-form films.
 
 ## Services & Standard Pricing (KRW, VAT Excluded)
 * **Track A — B2B Brand & Tech Film**: Standard 3M KRW (1-2 min), Pro 6M KRW (3-5 min), Enterprise 12M+ KRW (5-10 min)
