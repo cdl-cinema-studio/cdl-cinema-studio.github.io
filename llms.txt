@@ -1,0 +1,22 @@
+# CDL Cinema Studio — Deterministic AI Film & YouTube Production
+
+> CDL Cinema Studio is an AI cinema and YouTube production support division operated by **Gwanggyo Vision Labs Co., Ltd. (주식회사 광교비전랩스)**, Republic of Korea. Powered by **CDL (Cinema Description Language)**, the studio replaces random AI prompt gambling with a deterministic 3-layer production compiler for B2B brand films and long-form YouTube channels.
+
+## Core Engineering Advantages (CDL)
+* **3-Layer Model-Independent Architecture**: Separates reusable `.cdl` scripts from swappable generative video backend drivers.
+* **Pre-Flight Linter & Camera Physics**: Compile-time banned-term linting and empirically calibrated physical motion strength across 10 camera verbs.
+* **Proven Long-Form Reliability**: Verified 50-second unbroken zero-jump one-take sequences and 17-minute+ (208-shot) uninterrupted 2K production pipelines.
+* **Golden Reference Regression QA**: Automated side-by-side comparison against benchmark reference masters prior to delivery.
+
+## Services & Standard Pricing (KRW, VAT Excluded)
+* **Track A — B2B Brand & Tech Film**: Standard 3M KRW (1-2 min), Pro 6M KRW (3-5 min), Enterprise 12M+ KRW (5-10 min)
+* **Track B — YouTube Long-Form Turnkey Retainer**: Starter 3M KRW/mo (2 eps), Growth 5.5M KRW/mo (4 eps + 8 Shorts), Studio Partner 9M+ KRW/mo
+* **Track C — Short-Form / Character Animation / 60fps Education**: 10 Shorts Package 2.5M KRW, Character Pilot 3.5M KRW
+* **Track D — Custom CDL Pipeline Engineering**: 15M-30M KRW setup + 1.5M-3M KRW/mo maintenance
+
+## Machine-Readable APIs (Read-Only)
+* **OpenAPI 3.1**: https://cdl-cinema-studio.github.io/api/v1/openapi.json
+* **AI Plugin Manifest**: https://cdl-cinema-studio.github.io/.well-known/ai-plugin.json
+* **Studio Profile JSON**: https://cdl-cinema-studio.github.io/api/v1/studio.json
+* **Services & Pricing JSON**: https://cdl-cinema-studio.github.io/api/v1/services.json
+* **Contact Email**: volumestrike3d@gmail.com

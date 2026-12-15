@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDL Cinema Studio | 결정론적 AI 장편 영상 · 유튜브 제작 지원</title>
+  <meta name="description" content="확률적 랜덤 생성을 넘어 코드·린터·물리 계수로 통제하는 결정론적 AI 시네마 엔진(CDL) 기반 B2B 기업 홍보필름 및 유튜브 장편 턴키 제작 지원 스튜디오.">
+  <meta name="keywords" content="CDL Cinema Studio, AI 영상 제작, AI 장편 영상, 유튜브 제작 대행, 기업 홍보영상 AI, 결정론적 AI 시네마, 원테이크 AI 영상, 광교비전랩스">
+  <meta property="og:title" content="CDL Cinema Studio — 결정론적 AI 장편 영상 · 유튜브 제작 지원">
+  <meta property="og:description" content="50초 무컷 원테이크·17분 208샷 무중단 양산 실증. B2B 기업 필름부터 유튜브 월정액 턴키까지.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cdl-cinema-studio.github.io/">
+  <link rel="canonical" href="https://cdl-cinema-studio.github.io/">
+
+  <!-- AI Agent & Machine-Readable API Discovery Links -->
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="LLM Concise Summary (llms.txt)">
+  <link rel="alternate" type="application/json" href="api/v1/services.json" title="CDL Cinema Studio Services JSON API">
+  <link rel="describedby" type="application/openapi+json" href="api/v1/openapi.json" title="CDL Cinema Studio OpenAPI 3.1 Specification">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cdl-cinema-studio.github.io/#studio",
+        "name": "CDL Cinema Studio",
+        "legalName": "주식회사 광교비전랩스 (Gwanggyo Vision Labs Co., Ltd.)",
+        "url": "https://cdl-cinema-studio.github.io/",
+        "email": "volumestrike3d@gmail.com",
+        "description": "결정론적 시네마 기술 언어(CDL) 기반 B2B 기업 홍보영상 및 유튜브 장편 턴키 제작 지원 스튜디오",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "CDL AI 기업 홍보필름 및 유튜브 장편 턴키 제작 지원",
+        "provider": { "@id": "https://cdl-cinema-studio.github.io/#studio" },
+        "serviceType": "AI Video Production & YouTube Turnkey Production Support",
+        "areaServed": "KR"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "CDL Cinema Studio는 일반 AI 영상 제작 대행사와 무엇이 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일반 AI 대행사가 5초짜리 랜덤 프롬프트 뽑기에 의존하는 반면, CDL Cinema Studio는 자체 개발한 결정론적 시네마 기술 언어(CDL), 컴파일 타임 금지어 린터, 카메라 동사별 물리 계수 및 정답지 회귀 검증을 통해 50초 무컷 원테이크와 17분 이상 장편 영상을 일관된 화풍으로 무중단 제작합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "기업 홍보영상이나 유튜브 제작 지원 단가와 납기는 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "B2B 기업 필름은 1~2분 Standard 300만 원(5~7영업일), 3~5분 Pro 600만 원(7~10영업일)부터이며, 유튜브 장편 월정액 턴키는 월 2편 300만 원, 월 4편 550만 원(VAT 별도)부터 지원합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: #0b0a0e;
+      --bg-surface: #14121a;
+      --bg-surface-hover: #1b1824;
+      --border: #282334;
+      --gold: #e0b354;
+      --gold-soft: rgba(224, 179, 84, 0.12);
+      --amber: #f59e0b;
+      --text-main: #f6f4ef;
+      --text-muted: #a39dae;
+      --font: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-obsidian);
+      color: var(--text-main);
+      font-family: var(--font);
+      line-height: 1.65;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 10, 14, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #e0b354 0%, #b47b21 100%);
+      color: #0b0a0e;
+      font-weight: 900;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.5px;
+    }
+    .brand-title { font-size: 18px; font-weight: 800; color: #fff; line-height: 1.2; }
+    .brand-sub { font-size: 11.5px; color: var(--text-muted); }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 14px; }
+    .nav-links a { color: var(--text-muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--gold); text-decoration: none; }
+
+    /* Hero */
+    .hero {
+      padding: 84px 0 60px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 0%, rgba(224, 179, 84, 0.14) 0%, rgba(11, 10, 14, 0) 65%);
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(224, 179, 84, 0.35);
+      color: var(--gold);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -1px;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 780px;
+      margin: 0 auto 34px;
+    }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+    .btn-primary {
+      background: var(--gold);
+      color: #0b0a0e;
+      font-weight: 800;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    .btn-primary:hover { background: #ecc56d; text-decoration: none; }
+    .btn-secondary {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: #fff;
+      font-weight: 600;
+      padding: 13px 24px;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    .btn-secondary:hover { border-color: var(--gold); text-decoration: none; }
+
+    /* Proof Metrics */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .metric {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 16px;
+    }
+    .metric-val { font-size: 24px; font-weight: 800; color: var(--gold); margin-bottom: 4px; }
+    .metric-label { font-size: 13px; color: var(--text-muted); }
+
+    section { padding: 56px 0; }
+    .sec-head { text-align: center; margin-bottom: 36px; }
+    .sec-head h2 { font-size: 30px; font-weight: 800; margin-bottom: 10px; }
+    .sec-head p { color: var(--text-muted); font-size: 15.5px; }
+
+    /* CDL 3-Layer Diagram */
+    .cdl-arch {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 26px;
+    }
+    .cdl-flow {
+      display: grid;
+      grid-template-columns: 1fr 28px 1fr 28px 1fr;
+      align-items: center;
+      gap: 10px;
+    }
+    .cdl-box {
+      background: #0f0d15;
+      border: 1px solid #302940;
+      border-radius: 10px;
+      padding: 22px 18px;
+      height: 100%;
+    }
+    .cdl-step { font-size: 11px; font-weight: 800; color: var(--gold); letter-spacing: 0.8px; margin-bottom: 8px; }
+    .cdl-box h3 { font-size: 17px; margin-bottom: 8px; color: #fff; }
+    .cdl-box p { font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
+    .cdl-arrow { text-align: center; color: var(--gold); font-size: 22px; font-weight: 800; }
+
+    /* Packages Grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .pkg {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .pkg:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .pkg-tag {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 4px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .pkg h3 { font-size: 21px; margin-bottom: 8px; }
+    .pkg-price { font-size: 15px; font-weight: 700; color: var(--gold); margin-bottom: 14px; }
+    .pkg p { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
+    .pkg ul { list-style: none; font-size: 13.5px; color: #d8d3e0; }
+    .pkg ul li { margin-bottom: 8px; }
+    .pkg ul li strong { color: var(--gold); margin-right: 4px; }
+
+    /* 3-Gate Process */
+    .gates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .gate {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .gate h4 { font-size: 16px; color: #fff; margin-bottom: 8px; }
+    .gate p { font-size: 13.5px; color: var(--text-muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 14px; }
+
+    @media (max-width: 860px) {
+      .hero h1 { font-size: 30px; }
+      .metrics, .grid-2, .gates, .cdl-flow { grid-template-columns: 1fr; }
+      .cdl-arrow { transform: rotate(90deg); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-mark">CDL</div>
+        <div>
+          <div class="brand-title">CDL Cinema Studio</div>
+          <div class="brand-sub">Deterministic AI Film &amp; YouTube Production</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#cdl-tech">CDL 기술</a>
+        <a href="#packages">제작 패키지</a>
+        <a href="#process">3단계 게이트</a>
+        <a href="#contact">제작 문의</a>
+        <a href="llms.txt" target="_blank" style="color: var(--gold);">/llms.txt</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="pill">DETERMINISTIC AI CINEMA ENGINE · CDL</span>
+      <h1>랜덤 AI 가챠를 끝낸<br><span>산업용 CNC급 장편 AI 영상 제작</span></h1>
+      <p>
+        CDL(Cinema Description Language) 컴파일러와 사전 오류 차단 린터, 동사별 물리 계수로<br>
+        50초 무컷 원테이크부터 17분 이상 장편 다큐·기업 홍보필름·유튜브 채널까지 일정하고 정확하게 양산합니다.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="mailto:volumestrike3d@gmail.com?subject=[CDL Cinema Studio] 영상 제작 문의">프로젝트 제작 문의하기</a>
+        <a class="btn-secondary" href="#packages">패키지 및 단가 보기</a>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <div class="metric-val">50초 무컷</div>
+          <div class="metric-label">디졸브·점프 없는 100% 원테이크 실증</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val">17분+ 장편</div>
+          <div class="metric-label">208샷 무중단 자동 파이프라인 검증</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val">7대 장벽 해결</div>
+          <div class="metric-label">물리 오류·환각·블러 누적 코드 차단</div>
+        </div>
+        <div class="metric">
+          <div class="metric-val">모델 독립</div>
+          <div class="metric-label">차세대 AI 모델 무손실 드라이버 교체</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cdl-tech">
+    <div class="container">
+      <div class="sec-head">
+        <h2>왜 일반 AI 대행사가 아닌 CDL인가?</h2>
+        <p>프롬프트 감에 의존하는 확률 뽑기를 3계층 소프트웨어 공학 파이프라인으로 대체했습니다</p>
+      </div>
+      <div class="cdl-arch">
+        <div class="cdl-flow">
+          <div class="cdl-box">
+            <div class="cdl-step">LAYER 01 · FRONTEND SCRIPT</div>
+            <h3>CDL 연출 추상화 언어</h3>
+            <p>장면·화풍·조명·의상·카메라 동사를 프로그래밍 언어처럼 구조화합니다. AI 모델이 바뀌어도 고객의 작품 스크립트는 영구 자산으로 보존됩니다.</p>
+          </div>
+          <div class="cdl-arrow">→</div>
+          <div class="cdl-box">
+            <div class="cdl-step">LAYER 02 · COMPILER &amp; LINTER</div>
+            <h3>사전 오류 차단 &amp; 물리 계수 주입</h3>
+            <p>실행 전 금지어 린터(Pre-Flight Linter)로 환각·질감 오염을 차단하고, 10대 카메라 동사별 실증 물리 계수를 자동 주입해 정체·부양 오류를 방지합니다.</p>
+          </div>
+          <div class="cdl-arrow">→</div>
+          <div class="cdl-box">
+            <div class="cdl-step">LAYER 03 · FACTORY &amp; QA</div>
+            <h3>2K 무중단 양산 &amp; 회귀 검증</h3>
+            <p>2K 앵커 스틸 사전 승인 후 장편을 무중단 렌더링하며, 기준 레퍼런스 상하 대조 회귀 검증을 거쳐 일관된 극장급 화질로 납품합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="container">
+      <div class="sec-head">
+        <h2>4대 영상제작 · 유튜브 지원 패키지</h2>
+        <p>기업 홍보 필름부터 유튜브 월정액 턴키, 맞춤형 CDL 파이프라인 구축까지</p>
+      </div>
+      <div class="grid-2">
+        <div class="pkg">
+          <span class="pkg-tag">TRACK A · B2B BRAND &amp; TECH FILM</span>
+          <h3>B2B 기업 홍보 · 기술 스토리텔링 필름</h3>
+          <div class="pkg-price">Standard 300만 원 (1~2분) · Pro 600만 원 (3~5분) · Enterprise 1,200만 원~</div>
+          <p>기존 실사 촬영·3D CG 대비 제작비 1/3~1/5, 납기 5~10영업일로 영화급 2K 기업 홍보영상·전시회 오프닝·제품 비전 필름을 제작합니다.</p>
+          <ul>
+            <li><strong>✓</strong> 50초 무컷 원테이크 시퀀스 및 커스텀 화풍 설계</li>
+            <li><strong>✓</strong> 2K 앵커 스틸 사전 승인 후 렌더링 착수</li>
+            <li><strong>✓</strong> 국/영문 자막·나레이션·상업적 클린 음원 마스터링</li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <span class="pkg-tag">TRACK B · YOUTUBE TURNKEY RETAINER</span>
+          <h3>유튜브 채널 장편 턴키 월정액 지원</h3>
+          <div class="pkg-price">Starter 월 300만 원 (2편) · Growth 월 550만 원 (4편) · Partner 월 900만 원~</div>
+          <p>기업 공식 채널, 지식·역사·경제·브랜드 스토리텔링 유튜브 채널을 위해 화풍이 흔들리지 않는 장편(10~20분)을 매주 안정 공급합니다.</p>
+          <ul>
+            <li><strong>✓</strong> 스크립트 CDL 컴파일 · 장편 2K 렌더링 · 마스터링 일괄 지원</li>
+            <li><strong>✓</strong> 클릭률 최적화 썸네일 2~3안 및 숏츠(Shorts) 파생 클립</li>
+            <li><strong>✓</strong> 다국어 더빙 글로벌 채널 복제 확장 옵션</li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <span class="pkg-tag">TRACK C · HIGH-VOLUME FORMAT</span>
+          <h3>숏폼 · 캐릭터 애니 · 60fps 교육/퀴즈</h3>
+          <div class="pkg-price">숏폼 10편 250만 원 · 고정 캐릭터 파일럿 350만 원</div>
+          <p>고정 캐릭터 시트 기반 대화극 시리즈 및 60fps 코드 정밀 생성 기반의 사내 교육·인포그래픽·퀴즈 숏폼을 대량 제작합니다.</p>
+          <ul>
+            <li><strong>✓</strong> 캐릭터 외형 일관성 고정 및 다중 화자 음성 연출</li>
+            <li><strong>✓</strong> 브랜드 컬러·템플릿 기반 고속 반복 생산</li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <span class="pkg-tag">TRACK D · ENGINEERING &amp; PIPELINE</span>
+          <h3>맞춤형 CDL 제작 파이프라인 구축 용역</h3>
+          <div class="pkg-price">구축 1,500만~3,000만 원 · 월 유지보수 150만~300만 원</div>
+          <p>영상 제작사·MCN·사내 미디어팀을 위해 전용 화풍 레시피와 CDL 자동화 제작 파이프라인을 맞춤형으로 구축·공급합니다.</p>
+          <ul>
+            <li><strong>✓</strong> 전용 브랜드 화풍 레시피 및 컴파일러 워크플로우 납품</li>
+            <li><strong>✓</strong> 차세대 영상 AI 모델 출시 시 드라이버 무손실 업그레이드</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="sec-head">
+        <h2>수정 공수를 90% 줄이는 3단계 게이트</h2>
+        <p>렌더링 전 2K 앵커 스틸을 먼저 확정하여 결과물 오차를 사전에 차단합니다</p>
+      </div>
+      <div class="gates">
+        <div class="gate">
+          <h4>GATE 01 · 기획 &amp; CDL 스크립트 확정</h4>
+          <p>목표 메시지·타겟 채널·화풍 프리셋을 확정하고, 씬별 카메라 동사와 내레이션이 담긴 CDL 스크립트를 설계합니다.</p>
+        </div>
+        <div class="gate">
+          <h4>GATE 02 · 2K 앵커 스틸 일괄 승인</h4>
+          <p>영상 렌더링 전 모든 씬의 대표 2K 앵커 스틸을 고객에게 먼저 검수받아 화풍·구도·인물 일관성을 100% 확정합니다.</p>
+        </div>
+        <div class="gate">
+          <h4>GATE 03 · 장편 렌더링 &amp; 회귀 QA 납품</h4>
+          <p>승인된 앵커 기반으로 CDL 팩토리 자동 렌더링·음향 마스터링·QA 검수를 완료하여 최종 2K 마스터(.mp4)를 납품합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-links">
+        <a href="llms.txt" target="_blank">llms.txt</a>
+        <a href="api/v1/openapi.json" target="_blank">OpenAPI 3.1</a>
+        <a href="api/v1/services.json" target="_blank">Services JSON API</a>
+        <a href="robots.txt" target="_blank">robots.txt</a>
+        <a href="sitemap.xml" target="_blank">sitemap.xml</a>
+      </div>
+      <p style="margin-bottom: 6px;">&copy; 2026 CDL Cinema Studio — Operated by 주식회사 광교비전랩스 (Gwanggyo Vision Labs Co., Ltd.). All rights reserved.</p>
+      <p style="margin-bottom: 6px;">사업자등록번호: 477-87-03834 | 법인등록번호: 134511-0079667 | 대한민국 경기도 용인시 수지구 상현로 5, 4층 402-아이호</p>
+      <p>제작 · 제휴 문의: <a href="mailto:volumestrike3d@gmail.com" style="font-weight: 700;">volumestrike3d@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
