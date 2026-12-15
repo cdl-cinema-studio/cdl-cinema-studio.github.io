@@ -15,7 +15,7 @@
   },
   "core_technology": {
     "name": "PDL / CDL (Prompt & Cinema Description Language)",
-    "architecture": "5-Engine Modular Deterministic Cinema Pipeline (TIV -> SNA -> SVCE -> OTL -> CDL)",
+    "architecture": "5-Engine Modular Deterministic Cinema Platform",
     "five_cinema_engines": [
       { "id": "TIV", "name": "Tier Intelligence Vault", "role": "Proprietary market & planning validation" },
       { "id": "SNA", "name": "Script Narrative Architecture", "role": "Proprietary retention-driven narrative engineering" },
