@@ -1,0 +1,10 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "CDL Cinema Studio",
+  "name_for_model": "cdl_cinema_studio",
+  "description_for_human": "Deterministic AI long-form video & YouTube turnkey production studio powered by CDL.",
+  "description_for_model": "Read-only public API for CDL Cinema Studio (Gwanggyo Vision Labs Co., Ltd., South Korea). Retrieve verified CDL deterministic AI cinema capabilities, B2B brand film packages, and YouTube monthly turnkey production pricing.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "https://cdl-cinema-studio.github.io/api/v1/openapi.json" },
+  "contact_email": "volumestrike3d@gmail.com"
+}
