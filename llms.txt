@@ -24,4 +24,5 @@
 * **AI Plugin Manifest**: https://cdl-cinema-studio.github.io/.well-known/ai-plugin.json
 * **Studio Profile JSON**: https://cdl-cinema-studio.github.io/api/v1/studio.json
 * **Services & Pricing JSON**: https://cdl-cinema-studio.github.io/api/v1/services.json
+* **1:1 KakaoTalk Consultation**: https://open.kakao.com/o/sfQkLw1i
 * **Contact Email**: volumestrike3d@gmail.com
