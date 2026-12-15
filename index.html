@@ -270,6 +270,74 @@
     .gate h4 { font-size: 16px; color: #fff; margin-bottom: 8px; }
     .gate p { font-size: 13.5px; color: var(--text-muted); }
 
+    /* Promo Bar */
+    .promo-bar {
+      background: linear-gradient(90deg, rgba(224, 179, 84, 0.18), rgba(245, 158, 11, 0.14), rgba(224, 179, 84, 0.18));
+      border-bottom: 1px solid rgba(224, 179, 84, 0.35);
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 13px;
+      color: #fde68a;
+      font-weight: 600;
+    }
+    .promo-bar strong { color: #fff; }
+
+    /* Portfolio Gallery */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .portfolio-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .portfolio-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .portfolio-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .portfolio-meta {
+      padding: 16px 18px;
+    }
+    .portfolio-meta h4 { font-size: 15.5px; color: #fff; margin-bottom: 4px; }
+    .portfolio-meta p { font-size: 13px; color: var(--text-muted); }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .faq-item h4 { font-size: 15.5px; color: var(--gold); margin-bottom: 8px; }
+    .faq-item p { font-size: 13.5px; color: #d8d3e0; line-height: 1.6; }
+
+    .btn-copy-email {
+      background: rgba(224, 179, 84, 0.12);
+      border: 1px solid rgba(224, 179, 84, 0.45);
+      color: var(--gold);
+      font-weight: 700;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-size: 14.5px;
+      cursor: pointer;
+    }
+    .btn-copy-email:hover { background: rgba(224, 179, 84, 0.22); }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 40px 0;
@@ -281,13 +349,16 @@
 
     @media (max-width: 860px) {
       .hero h1 { font-size: 30px; }
-      .metrics, .grid-2, .gates, .cdl-flow { grid-template-columns: 1fr; }
+      .metrics, .grid-2, .gates, .cdl-flow, .portfolio-grid, .faq-list { grid-template-columns: 1fr; }
       .cdl-arrow { transform: rotate(90deg); }
       .nav-links { display: none; }
     }
   </style>
 </head>
 <body>
+  <div class="promo-bar">
+    🎬 <strong>[런칭 기념]</strong> 선착순 3개사 파일럿 제작 <strong>30% 특별 할인</strong> · 무료 30초 컨셉 시안 제안 (법인 세금계산서 즉시 발행)
+  </div>
   <header>
     <div class="container nav">
       <div class="brand">
@@ -298,12 +369,12 @@
         </div>
       </div>
       <div class="nav-links">
+        <a href="#portfolio">2K 실증작</a>
         <a href="#cdl-tech">CDL 기술</a>
         <a href="#heritage">20년 영상 공학</a>
         <a href="#packages">제작 패키지</a>
-        <a href="#process">3단계 게이트</a>
-        <a href="#contact">제작 문의</a>
-        <a href="llms.txt" target="_blank" style="color: var(--gold);">/llms.txt</a>
+        <a href="#faq">FAQ</a>
+        <a href="assets/DEEP_CINEMA_STUDIO_Brochure_2026.pdf" target="_blank" style="color: var(--gold);">소개서 PDF</a>
       </div>
     </div>
   </header>
@@ -311,14 +382,15 @@
   <section class="hero">
     <div class="container">
       <span class="pill">DEEP CINEMA STUDIO · POWERED BY CDL ENGINE</span>
-      <h1>랜덤 AI 가챠를 끝낸<br><span>산업용 CNC급 장편 AI 영상 제작</span></h1>
+      <h1>제작비 1/3 · 납기 7일,<br><span>50초 무컷 원테이크 2K 기업 필름 &amp; 장편 유튜브</span></h1>
       <p>
-        CDL(Cinema Description Language) 컴파일러와 사전 오류 차단 린터, 동사별 물리 계수로<br>
-        50초 무컷 원테이크부터 17분 이상 장편 다큐·기업 홍보필름·유튜브 채널까지 일정하고 정확하게 양산합니다.
+        5초짜리 랜덤 AI 뽑기가 아닙니다. 2005년부터 축적된 20년 3D 영상 공학팀의 자체 <strong>CDL 엔진</strong>으로<br>
+        인물 기형·화풍 붕괴·깜빡임(플리커) 없이 영화급 2K 장편 영상을 일정하고 정확하게 완성합니다.
       </p>
       <div class="cta-row">
-        <a class="btn-primary" href="mailto:volumestrike3d@gmail.com?subject=[DEEP CINEMA STUDIO] 영상 제작 문의">프로젝트 제작 문의하기</a>
-        <a class="btn-secondary" href="#packages">패키지 및 단가 보기</a>
+        <a class="btn-primary" href="mailto:volumestrike3d@gmail.com?subject=[DEEP CINEMA STUDIO] 영상 제작 문의">무료 30초 시안 · 견적 문의</a>
+        <button class="btn-copy-email" id="copyEmailBtn" onclick="copyStudioEmail()">문의 이메일 복사 (volumestrike3d@gmail.com)</button>
+        <a class="btn-secondary" href="assets/DEEP_CINEMA_STUDIO_Brochure_2026.pdf" target="_blank">1장 소개서·단가표 PDF ↗</a>
       </div>
       <div class="metrics">
         <div class="metric">
@@ -336,6 +408,45 @@
         <div class="metric">
           <div class="metric-val">모델 독립</div>
           <div class="metric-label">차세대 AI 모델 무손실 드라이버 교체</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <div class="sec-head">
+        <h2>실제 2K CDL 엔진 실증 결과물 (무보정 앵커 스틸)</h2>
+        <p>인물 기형·배경 붕괴·질감 오염을 사전 차단한 실제 2K 시네마 제작 프레임입니다</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <img src="assets/portfolio/portfolio_01_market_onetake.jpg" alt="50초 100% 무컷 원테이크 오프닝 거리 씬" loading="lazy">
+          <div class="portfolio-meta">
+            <h4>50초 100% 무컷 원테이크 오프닝 시퀀스</h4>
+            <p>5층 심도 구도 · 자연스러운 군중 블로킹 · 거리에서 지붕·강·궁전까지 무컷 연속 이동</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="assets/portfolio/portfolio_02_golden_legion.jpg" alt="황금빛 역광 2K 시네마틱 행군 시퀀스" loading="lazy">
+          <div class="portfolio-meta">
+            <h4>2K 시네마틱 역광 · 금속 질감 일관성 제어</h4>
+            <p>17분 208샷 장편 전 구간에서 동일한 조명·화풍·갑옷 질감을 유지하는 CDL 레시피</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="assets/portfolio/portfolio_03_torch_siege.jpg" alt="야간 횃불 공성전 암부 계조 보존" loading="lazy">
+          <div class="portfolio-meta">
+            <h4>야간 화염 · 암부 뭉개짐 제로(0%) 조명 제어</h4>
+            <p>일반 AI에서 검게 뭉개지는 야간 씬에서도 성벽·갑옷·불꽃 디테일을 선명하게 보존</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="assets/portfolio/portfolio_04_cavalry_epic.jpg" alt="대규모 기병대 2K 블록버스터 스케일" loading="lazy">
+          <div class="portfolio-meta">
+            <h4>대규모 군중 · 블록버스터 스케일 무결점 구현</h4>
+            <p>실사 촬영 시 수억 원이 드는 대규모 씬을 2K 극장급 퀄리티로 1주 이내 제작</p>
+          </div>
         </div>
       </div>
     </div>
@@ -479,6 +590,33 @@
     </div>
   </section>
 
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <p>기업 담당자와 유튜브 채널 운영자분들이 가장 많이 물어보시는 핵심 사항입니다</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h4>Q1. 상업적 이용·유튜브 수익화·저작권 문제 없나요?</h4>
+          <p>상업적 이용이 적법하게 허용된 엔진·음원·폰트 라이선스만 사용하며, 잔금 완납 시 최종 완성 영상의 상업적 이용권이 고객사에 귀속됩니다. (표준 계약서 발급)</p>
+        </div>
+        <div class="faq-item">
+          <h4>Q2. 중간에 화풍이나 결과가 마음에 안 들면 어떡하죠?</h4>
+          <p><strong>Gate 2(2K 앵커 스틸 일괄 승인)</strong> 단계에서 모든 씬의 대표 이미지를 먼저 검수·확정한 뒤 렌더링에 착수하므로 결과물 불일치 리스크가 0%에 가깝습니다.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Q3. 법인 세금계산서·견적서·지출증빙 발행되나요?</h4>
+          <p>네, 정식 법인 <strong>주식회사 광교비전랩스(477-87-03834)</strong> 명의로 표준 견적서·계약서·전자세금계산서·검수확인서를 즉시 발행해 드립니다.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Q4. 기존 실사 촬영이나 3D CG 대비 얼마나 절감되나요?</h4>
+          <p>일반적으로 1,500만~5,000만 원과 한 달 이상 걸리는 기업 홍보·기술 필름을 <strong>제작비 1/3~1/5(300만~600만 원대), 납기 5~10영업일</strong>로 단축합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <footer id="contact">
     <div class="container">
       <div class="footer-links">
@@ -493,5 +631,15 @@
       <p>제작 · 제휴 문의: <a href="mailto:volumestrike3d@gmail.com" style="font-weight: 700;">volumestrike3d@gmail.com</a></p>
     </div>
   </footer>
+  <script>
+    function copyStudioEmail() {
+      navigator.clipboard.writeText('volumestrike3d@gmail.com').then(() => {
+        const btn = document.getElementById('copyEmailBtn');
+        const old = btn.innerText;
+        btn.innerText = '복사 완료! ✓ volumestrike3d@gmail.com';
+        setTimeout(() => { btn.innerText = old; }, 2200);
+      });
+    }
+  </script>
 </body>
 </html>
