@@ -1,10 +1,10 @@
-# DEEP CINEMA STUDIO — Powered by CDL Engine (Deterministic AI Film & YouTube Production)
+# DEEP CINEMA STUDIO — Powered by CDL Studio v1.0 (Deterministic AI Film & YouTube Production)
 
-> **DEEP CINEMA STUDIO (딥 시네마 스튜디오)** is an AI cinema and YouTube production support studio operated by **Gwanggyo Vision Labs Co., Ltd. (주식회사 광교비전랩스)**, Republic of Korea. Powered by our proprietary **CDL Engine (Cinema Description Language)**, the studio replaces random AI prompt gambling with a deterministic 3-layer production compiler for B2B brand films and long-form YouTube channels.
+> **DEEP CINEMA STUDIO (딥 시네마 스튜디오)** is an AI cinema and YouTube production studio operated by **Gwanggyo Vision Labs Co., Ltd. (주식회사 광교비전랩스)**, Republic of Korea. Powered by our proprietary **CDL Studio v1.0** unified 5-engine platform, the studio delivers reliable 2K B2B brand films, long-form YouTube turnkey production, and commercial software licenses.
 
 ## Engineering Heritage (Since 2005 — Not an Ad-Hoc Agency)
 * **20+ Years of 3D CT & X-ray Visualization**: Founded by senior computer graphics and volumetric imaging engineers with hands-on 3D CT/X-ray rendering and lossless 32-bit floating-point imaging experience since 2005.
-* **PDL / CDL Deterministic Prompt & Cinema Engineering**: Replaces ad-hoc prompting with structured PDL (Prompt Description Language) and CDL (Cinema Description Language) compilers and compile-time linters.
+* **CDL Studio v1.0 Unified Platform**: Replaces ad-hoc prompting with a proprietary 5-engine deterministic cinema platform and pre-render quality gating.
 * **ONNX / DirectML AI Vision & GPU Parallel Computing**: Combines ONNX Runtime / DirectML edge AI inference, CUDA / DirectCompute GPU parallel processing, and physics-based artifact restoration for deterministic 2K long-form cinema production.
 
 ## The 5 Independent Cinema Engines of CDL Studio v1.0
