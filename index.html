@@ -442,8 +442,8 @@
     /* Portfolio Gallery */
     .portfolio-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
     }
     .portfolio-card {
       background: var(--bg-surface);
@@ -463,10 +463,21 @@
       display: block;
     }
     .portfolio-meta {
-      padding: 16px 18px;
+      padding: 15px 16px;
     }
-    .portfolio-meta h4 { font-size: 15.5px; color: #fff; margin-bottom: 4px; }
-    .portfolio-meta p { font-size: 13px; color: var(--text-muted); }
+    .portfolio-ep-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      letter-spacing: 0.3px;
+    }
+    .portfolio-meta h4 { font-size: 15px; color: #fff; margin-bottom: 5px; line-height: 1.35; }
+    .portfolio-meta p { font-size: 12.8px; color: var(--text-muted); line-height: 1.5; }
 
     /* FAQ Accordion */
     .faq-list {
@@ -592,36 +603,57 @@
   <section id="portfolio">
     <div class="container">
       <div class="sec-head">
-        <h2>실제 2K CDL 엔진 실증 결과물 (무보정 앵커 스틸)</h2>
-        <p>인물 기형·배경 붕괴·질감 오염을 사전 차단한 실제 2K 시네마 제작 프레임입니다</p>
+        <h2>실제 2K QHD CDL 엔진 실증 포트폴리오 (무보정 마스터 프레임)</h2>
+        <p>인물 기형·배경 붕괴·암부 손실 없이 CDL Studio v1.0 파이프라인으로 완성한 최신 2K QHD 시네마 프레임입니다</p>
       </div>
+
       <div class="portfolio-grid">
         <div class="portfolio-card">
-          <img src="assets/portfolio/portfolio_01_market_onetake.jpg" alt="50초 100% 무컷 원테이크 오프닝 거리 씬" loading="lazy">
+          <img src="assets/portfolio/ep03_01_istanbul_street.jpg" alt="고대 이스탄불 대로 2K 무컷 원테이크 오프닝" loading="lazy">
           <div class="portfolio-meta">
-            <h4>50초 100% 무컷 원테이크 오프닝 시퀀스</h4>
-            <p>5층 심도 구도 · 자연스러운 군중 블로킹 · 거리에서 지붕·강·궁전까지 무컷 연속 이동</p>
+            <span class="portfolio-ep-tag">ONE-TAKE · 2K QHD</span>
+            <h4>대로 2K 무컷 원테이크 오프닝 시퀀스</h4>
+            <p>깊은 심도 구도·자연스러운 군중 동선·원경 랜드마크까지 끊김 없는 연속 원테이크 주행</p>
           </div>
         </div>
         <div class="portfolio-card">
-          <img src="assets/portfolio/portfolio_02_golden_legion.jpg" alt="황금빛 역광 2K 시네마틱 행군 시퀀스" loading="lazy">
+          <img src="assets/portfolio/ep03_02_topkapi_palace.jpg" alt="궁전 실내 광학 및 황금 문양 일관성 제어" loading="lazy">
           <div class="portfolio-meta">
-            <h4>2K 시네마틱 역광 · 금속 질감 일관성 제어</h4>
-            <p>17분 208샷 장편 전 구간에서 동일한 조명·화풍·갑옷 질감을 유지하는 CDL 레시피</p>
+            <span class="portfolio-ep-tag">INTERIOR OPTICS · 2K QHD</span>
+            <h4>궁전 실내 광학 · 황금 문양 일관성 제어</h4>
+            <p>세밀한 기하학 창살·의복 자수·창밖 해협 원경까지 무붕괴 2K 광학·질감 제어</p>
           </div>
         </div>
         <div class="portfolio-card">
-          <img src="assets/portfolio/portfolio_03_torch_siege.jpg" alt="야간 횃불 공성전 암부 계조 보존" loading="lazy">
+          <img src="assets/portfolio/ep03_03_night_artillery.jpg" alt="야간 화포 암부 계조 제로 손실 제어" loading="lazy">
           <div class="portfolio-meta">
-            <h4>야간 화염 · 암부 뭉개짐 제로(0%) 조명 제어</h4>
-            <p>일반 AI에서 검게 뭉개지는 야간 씬에서도 성벽·갑옷·불꽃 디테일을 선명하게 보존</p>
+            <span class="portfolio-ep-tag">LOW-LIGHT · 2K QHD</span>
+            <h4>야간 화염 · 암부 계조 제로 손실 제어</h4>
+            <p>로열 사파이어 야경과 횃불 림라이트 아래 석벽·청동 화포·제복 디테일 완벽 보존</p>
           </div>
         </div>
         <div class="portfolio-card">
-          <img src="assets/portfolio/portfolio_04_cavalry_epic.jpg" alt="대규모 기병대 2K 블록버스터 스케일" loading="lazy">
+          <img src="assets/portfolio/ep04_01_giza_aerial.jpg" alt="대피라미드 2K 블록버스터 항공 스케일" loading="lazy">
           <div class="portfolio-meta">
-            <h4>대규모 군중 · 블록버스터 스케일 무결점 구현</h4>
-            <p>실사 촬영 시 수억 원이 드는 대규모 씬을 2K 극장급 퀄리티로 1주 이내 제작</p>
+            <span class="portfolio-ep-tag">AERIAL SCALE · 2K QHD</span>
+            <h4>대피라미드 2K 블록버스터 항공 스케일</h4>
+            <p>순백 석회암 외장재·강변 운하·고대 항구 도시를 IMAX 항공 시점으로 정밀 복원</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="assets/portfolio/ep04_02_bullettime_water.jpg" alt="시그니처 불릿 타임 시간 정지 물리 연출" loading="lazy">
+          <div class="portfolio-meta">
+            <span class="portfolio-ep-tag">BULLET-TIME · 2K QHD</span>
+            <h4>시그니처 불릿 타임(시간 정지) 물리 연출</h4>
+            <p>공중에 정지한 물줄기와 젖은 모래 마찰 역학을 극장판 오비탈 카메라 연출로 구현</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="assets/portfolio/ep04_03_ramp_hauling.jpg" alt="대규모 군중 건축 공정 동선 시뮬레이션" loading="lazy">
+          <div class="portfolio-meta">
+            <span class="portfolio-ep-tag">CROWD SCALE · 2K QHD</span>
+            <h4>대규모 군중 · 건축 공정 동선 시뮬레이션</h4>
+            <p>실사 촬영 시 수억 원이 드는 수백 명 규모 건설 경사로 씬을 2K 고밀도 원경으로 구현</p>
           </div>
         </div>
       </div>
