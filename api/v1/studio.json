@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-23",
   "studio_name": "DEEP CINEMA STUDIO",
   "studio_name_ko": "딥 시네마 스튜디오",
   "tagline": "Powered by CDL Studio v1.0",
@@ -38,7 +38,7 @@
       "unbroken_onetake_seconds": 50,
       "longform_uninterrupted_minutes": 17,
       "longform_shots": 208,
-      "resolution": "2K (1920x1088)",
+      "resolution": "2K QHD (2560x1440)",
       "quality_gate": "2K Anchor Still Pre-Approval + Automated Quality Assurance"
     }
   }
